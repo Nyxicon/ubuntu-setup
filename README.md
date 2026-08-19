@@ -31,20 +31,14 @@ These can also be manually picked and installed later if required.
 - - -
 
 ### Essential packages
-
-- sudo apt install libfuse2
-- sudo apt install curl
-- sudo apt install build-essential
-- sudo apt install cmake
+- sudo apt install libfuse2 curl build-essential cmake
 
 - - -
 
 ### Applications through apt
-
-- sudo apt install vlc
-- sudo apt install git
-- sudo apt install gimp
-- sudo apt install gedit
+- sudo apt install vlc git gimp gedit
+- OBS: https://obsproject.com/kb/linux-installation
+- Brave: https://brave.com/linux/ (if chromium based browser required, prefer over chrome)
 
 - - -
 
@@ -73,16 +67,6 @@ Set duckduckgo as default search engine.
 Install addons:
 - https://addons.mozilla.org/en-US/firefox/addon/ublock-origin/
 - https://addons.mozilla.org/en-US/firefox/addon/csgofloat/
-
-- - -
-
-### Chrome
-If a chromium based browser is required, follow: https://brave.com/linux/
-
-- - -
-
-### OBS
-Follow instructions at: https://obsproject.com/kb/linux-installation
 
 - - -
 
@@ -172,7 +156,7 @@ StartupNotify=true
 
 - - -
 
-### Celeste
+### Celeste Everest
 - Install Celeste Everest to `./local/share/Celeste-Everest`: https://everestapi.github.io/#installing-everest
 - Navigate to the installation directory and add a script `run.sh`:
 ```
@@ -198,12 +182,8 @@ Categories=Utility;
 - - -
 
 ### Minecraft
-Download the .deb package at:
+Download the .deb package at: https://www.minecraft.net/en-us/download
 
-https://www.minecraft.net/en-us/download
-
-Alternatively use PrismLauncher:
-
-https://prismlauncher.org/download/
+Alternatively use PrismLauncher: https://prismlauncher.org/download/
 
 [Add AppImage setup similar to Moonlight]
