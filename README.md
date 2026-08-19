@@ -172,6 +172,32 @@ StartupNotify=true
 
 - - -
 
+### Celeste
+
+- Install Celeste Everest to `./local/share/Celeste-Everest`: https://everestapi.github.io/#installing-everest
+- Navigate to the installation directory and add a script `run.sh`:
+```
+#!/bin/bash
+sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+trap 'sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=1' EXIT
+/home/yourname/scripts/myscript.sh
+```
+- Add desktop application in `~/.local/share/applications` called `Celeste-Everest.desktop`:
+```
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Celeste Everest
+Comment=Runs Celeste Everest mod
+Exec=/home/<user>/.local/share/Celeste-Olympus/run.sh
+Terminal=true
+Categories=Utility;
+```
+- Optionally include a icon using: `Icon=/home/<user>/.local/share/icons/celeste-everest.png` (https://everestapi.github.io/logo.png)
+- Run: `update-desktop-database ~/.local/share/applications`
+
+- - -
+
 ### Minecraft
 Download the .deb package at:
 
