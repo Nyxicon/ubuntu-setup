@@ -57,7 +57,14 @@ Add optional addons:
 - https://addons.mozilla.org/en-US/firefox/addon/noscript/
 - https://addons.mozilla.org/en-US/firefox/addon/csgofloat/
 
-**Note**: Selling on CSFloat only works in Firefox since LibreWolf is too restrictive.  
+**Note**: Selling on CSFloat only works in Firefox since LibreWolf is too restrictive.
+
+Removing shitty fandom web results:
+- Select the dashboard in uBlock, go to My filters, add:
+```
+google.com##a[href*="fandom.com"]:upward(1)
+google.com##a[href*="fandom.com"]:upward(.MjjYud)
+```
 
 - - -
 
