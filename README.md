@@ -97,6 +97,11 @@ https://store.steampowered.com/about/
 
 - - -
 
+### Spotify
+https://www.spotify.com/us/download/linux/
+
+- - -
+
 ### Discord
 Use the official .deb package at: https://wiki.ubuntuusers.de/Discord/
 
